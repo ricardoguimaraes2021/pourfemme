@@ -62,8 +62,8 @@ PourFemme e uma aplicacao web desenvolvida para auxiliar profissionais de esteti
 
 1. Clonar o repositorio:
 ```bash
-git clone https://github.com/ricardoguimaraes2021/purfemme.git
-cd purfemme
+git clone https://github.com/ricardoguimaraes2021/pourfemme.git
+cd pourfemme
 ```
 
 2. Instalar dependencias:
