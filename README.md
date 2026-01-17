@@ -6,6 +6,29 @@ Sistema de gestao financeira e operacional para esteticistas e saloes de beleza.
 
 PourFemme e uma aplicacao web desenvolvida para auxiliar profissionais de estetica na gestao do seu negocio. Permite o registo de atendimentos, controlo de despesas, gestao de caixa e geracao de relatorios financeiros.
 
+## Screenshots
+
+### Dashboard
+![Dashboard](Screenshots/Dashboard.png)
+
+### Atendimentos
+![Atendimentos](Screenshots/Atendimentos.png)
+
+### Clientes
+![Clientes](Screenshots/Clientes.png)
+
+### Servicos
+![Servicos](Screenshots/Servicos.png)
+
+### Despesas
+![Despesas](Screenshots/Despesas.png)
+
+### Caixa
+![Caixa](Screenshots/Caixa.png)
+
+### Relatorios
+![Relatorios](Screenshots/Relatorios.png)
+
 ## Funcionalidades
 
 ### Gestao de Atendimentos
